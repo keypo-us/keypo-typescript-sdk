@@ -3,7 +3,7 @@
 ## Overview
 The Keypo SDK provides cryptographic and data management functions for browser and Node.js environments.
 
-For usage instructions, please consult https://www.keypo.io/docs
+For usage instructions, please consult the [documentation wiki](https://github.com/keypo-us/keypo-typescript-sdk/wiki).
 
 ## Note
 
